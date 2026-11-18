@@ -72,3 +72,9 @@ ADMIN_USER=tuusuario ADMIN_PASSWORD=... npm run test:api
 2. En **Accesos de maestras → Crear acceso**; copia o comparte el enlace por WhatsApp.
 3. La maestra agrega grupos y alumnas; puede editar hasta el cierre.
 4. **Iniciar sesión fotográfica** → marca 3 fotos por alumna, ausentes, 2 fotos grupales, **Finalizar grupo**; al terminar todos, **Finalizar evento**.
+
+## Producción
+
+- App: https://control-fotografico-eventos-maydelgamerzs-projects.vercel.app
+- Panel: `/admin` · Enlaces de maestras: `/maestra/<token>`
+- Cada push a `main` se despliega automáticamente en Vercel.
